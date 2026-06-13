@@ -1,4 +1,4 @@
-# 25CS60R55 — Assignment 3: Wikipedia Title Generation
+# Wikipedia Title Generation
 
 Sequence-to-sequence models for automatic Wikipedia article title generation from article body text.
 
